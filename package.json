@@ -16,6 +16,6 @@
   "type": "module",
   "exports": {
     ".": "./main.js",
-    "helper": "./helper.js"
+    "./helper": "./helper.js"
   }
 }
